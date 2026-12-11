@@ -1,0 +1,36 @@
+# PHYSICAL_AI_AGENTS
+
+A growing collection of practical, self-contained AI agents for humanoid robot motion and manipulation safety, each a standalone `audit()` check with its own tests.
+
+## Agents
+
+| Agent | What it flags | Tested |
+| --- | --- | --- |
+| [JointTorqueLimitAudit](JointTorqueLimitAudit/) | Flags joints commanded or measured above their rated torque limit | Yes |
+| [GripperForceOvershootAudit](GripperForceOvershootAudit/) | Flags grasp force commands that overshoot what's needed to hold an object | Yes |
+| [GaitStabilityMarginAudit](GaitStabilityMarginAudit/) | Flags gait cycles where the ZMP leaves the support polygon margin | Yes |
+| [BalanceRecoveryTimeoutAudit](BalanceRecoveryTimeoutAudit/) | Flags balance recovery that takes longer than the safe window | Yes |
+| [ActuatorThermalThrottleAudit](ActuatorThermalThrottleAudit/) | Flags actuators running hot enough to trigger thermal throttling | Yes |
+| [JointEncoderDriftAudit](JointEncoderDriftAudit/) | Flags joint encoders drifted from calibrated zero beyond tolerance | Yes |
+| [CollisionAvoidanceMarginAudit](CollisionAvoidanceMarginAudit/) | Flags trajectories whose obstacle clearance is below the safety margin | Yes |
+| [EmergencyStopLatencyAudit](EmergencyStopLatencyAudit/) | Flags e-stop circuits whose latency exceeds the certified response time | Yes |
+| [PayloadCenterOfMassShiftAudit](PayloadCenterOfMassShiftAudit/) | Flags payloads that shift center of mass beyond safe stability limits | Yes |
+| [ForceTorqueSensorSaturationAudit](ForceTorqueSensorSaturationAudit/) | Flags wrist F/T sensors reporting values near saturation during contact | Yes |
+| [JointVelocityLimitAudit](JointVelocityLimitAudit/) | Flags commanded joint velocities exceeding the safe operating limit | Yes |
+| [GraspSlipDetectionAudit](GraspSlipDetectionAudit/) | Flags grasp controllers lacking or too slow at slip detection | Yes |
+| [BatteryUnderVoltageBrownoutAudit](BatteryUnderVoltageBrownoutAudit/) | Flags battery voltage operating close to brownout thresholds | Yes |
+| [KinematicSingularityProximityAudit](KinematicSingularityProximityAudit/) | Flags manipulator configurations close to kinematic singularities | Yes |
+| [IMUDriftCompensationAudit](IMUDriftCompensationAudit/) | Flags IMU orientation drift not corrected by sensor fusion | Yes |
+| [FootContactPressureImbalanceAudit](FootContactPressureImbalanceAudit/) | Flags severely imbalanced contact pressure across support feet | Yes |
+| [TrajectoryJerkLimitAudit](TrajectoryJerkLimitAudit/) | Flags trajectory jerk spikes above the mechanically safe limit | Yes |
+| [WorkspaceBoundaryViolationAudit](WorkspaceBoundaryViolationAudit/) | Flags end-effector motion outside the validated safe workspace | Yes |
+| [MotorCurrentLimitAudit](MotorCurrentLimitAudit/) | Flags motor current sustained above the continuous rating | Yes |
+| [TeleoperationLatencyCompensationAudit](TeleoperationLatencyCompensationAudit/) | Flags teleoperation latency exceeding the safe reaction margin uncompensated | Yes |
+
+## Getting started
+
+Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
+
+```bash
+python -m unittest discover -s tests
+```
