@@ -57,6 +57,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [SensorFusionLatencyAudit](SensorFusionLatencyAudit/) | Flags multi-sensor fusion pipelines whose output latency exceeds the control loop's real-time budget | Yes |
 
+| [BatteryCycleDegradationAudit](BatteryCycleDegradationAudit/) | Flags battery packs that have exceeded their manufacturer-rated charge cycle count | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
