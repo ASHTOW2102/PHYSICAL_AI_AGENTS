@@ -39,6 +39,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [ChassisVibrationAudit](ChassisVibrationAudit/) | Flags chassis-mounted sensors measuring vibration beyond the level considered safe for onboard electronics | Yes |
 
+| [PathDeviationAudit](PathDeviationAudit/) | Flags navigation controllers whose lateral deviation from the planned path exceeds the safety margin | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
