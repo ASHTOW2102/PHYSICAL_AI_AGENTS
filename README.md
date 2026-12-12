@@ -105,6 +105,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [GripperFingerWearAudit](GripperFingerWearAudit/) | Flags gripper finger surfaces worn beyond the percentage considered safe for reliable grasp friction | Yes |
 
+| [ControlLoopJitterAudit](ControlLoopJitterAudit/) | Flags real-time control loops whose timing jitter exceeds the margin needed for stable closed-loop control | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
