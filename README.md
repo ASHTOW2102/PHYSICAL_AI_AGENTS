@@ -59,6 +59,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [BatteryCycleDegradationAudit](BatteryCycleDegradationAudit/) | Flags battery packs that have exceeded their manufacturer-rated charge cycle count | Yes |
 
+| [MotorBackEMFAudit](MotorBackEMFAudit/) | Flags motors generating back-EMF above the level the drive electronics are rated to absorb | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
