@@ -31,6 +31,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [LidarScanLatencyAudit](LidarScanLatencyAudit/) | Flags LIDAR scan pipelines whose end-to-end latency exceeds the real-time safety budget | Yes |
 
+| [CameraFrameDropRateAudit](CameraFrameDropRateAudit/) | Flags vision pipelines dropping frames at a rate that degrades perception reliability | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
