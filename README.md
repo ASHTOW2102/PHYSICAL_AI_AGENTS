@@ -111,6 +111,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [VisualOdometryFeatureLossAudit](VisualOdometryFeatureLossAudit/) | Flags visual odometry pipelines losing tracked features at a rate that risks localization failure | Yes |
 
+| [RobotArmCableSnagForceAudit](RobotArmCableSnagForceAudit/) | Flags onboard cable routing experiencing snag forces during motion that exceed the safe tension limit | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
