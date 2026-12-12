@@ -89,6 +89,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [MagnetometerInterferenceAudit](MagnetometerInterferenceAudit/) | Flags magnetometers reading magnetic interference above the level that corrupts heading estimates | Yes |
 
+| [RobotArmStictionAudit](RobotArmStictionAudit/) | Flags manipulator joints whose static friction (stiction) exceeds the level that degrades fine force control | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
