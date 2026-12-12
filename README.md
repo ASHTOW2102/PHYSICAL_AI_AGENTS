@@ -65,6 +65,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [ExoskeletonAssistTorqueAudit](ExoskeletonAssistTorqueAudit/) | Flags exoskeleton assist actuators commanding torque above the wearer-safe limit | Yes |
 
+| [SuctionGripperVacuumLossAudit](SuctionGripperVacuumLossAudit/) | Flags vacuum gripper circuits losing more suction pressure than the safe hold margin allows | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
