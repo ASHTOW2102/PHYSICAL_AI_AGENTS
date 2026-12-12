@@ -63,6 +63,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [HeadTrackingLatencyAudit](HeadTrackingLatencyAudit/) | Flags head or gaze tracking subsystems whose latency exceeds the threshold needed for stable visual servoing | Yes |
 
+| [ExoskeletonAssistTorqueAudit](ExoskeletonAssistTorqueAudit/) | Flags exoskeleton assist actuators commanding torque above the wearer-safe limit | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
