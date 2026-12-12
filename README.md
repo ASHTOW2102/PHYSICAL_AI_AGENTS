@@ -129,6 +129,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [MultiRobotCollisionZoneOverlapAudit](MultiRobotCollisionZoneOverlapAudit/) | Flags shared workspace zones where multiple robots' planned motion volumes overlap beyond the safe margin | Yes |
 
+| [RobotArmStaticFrictionAudit](RobotArmStaticFrictionAudit/) | Flags manipulator joints whose static friction torque exceeds the level that impairs low-force tasks | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
