@@ -69,6 +69,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [WireHarnessFlexFatigueAudit](WireHarnessFlexFatigueAudit/) | Flags robot wire harnesses that have exceeded their rated flex-fatigue cycle count | Yes |
 
+| [DepthSensorNoiseFloorAudit](DepthSensorNoiseFloorAudit/) | Flags depth sensors whose measurement noise floor exceeds the level safe for precision manipulation | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
