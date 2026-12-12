@@ -41,6 +41,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [PathDeviationAudit](PathDeviationAudit/) | Flags navigation controllers whose lateral deviation from the planned path exceeds the safety margin | Yes |
 
+| [ArmReachOverextensionAudit](ArmReachOverextensionAudit/) | Flags manipulator commands that extend the arm beyond its mechanically rated reach | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
