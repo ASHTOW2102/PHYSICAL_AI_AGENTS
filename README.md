@@ -75,6 +75,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [CoolingFanRPMDropAudit](CoolingFanRPMDropAudit/) | Flags cooling fans whose RPM has dropped enough to risk thermal runaway in enclosed electronics | Yes |
 
+| [ProximitySensorBlindSpotAudit](ProximitySensorBlindSpotAudit/) | Flags proximity sensor arrays whose combined blind spot exceeds the safe coverage gap | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
