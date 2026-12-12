@@ -91,6 +91,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [RobotArmStictionAudit](RobotArmStictionAudit/) | Flags manipulator joints whose static friction (stiction) exceeds the level that degrades fine force control | Yes |
 
+| [BeltTensionLossAudit](BeltTensionLossAudit/) | Flags drive belts that have lost more tension than the safe operating margin allows | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
