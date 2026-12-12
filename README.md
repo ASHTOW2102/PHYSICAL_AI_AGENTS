@@ -37,6 +37,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [ServoDutyCycleOverrunAudit](ServoDutyCycleOverrunAudit/) | Flags servo motors sustaining a duty cycle above the manufacturer's rated continuous limit | Yes |
 
+| [ChassisVibrationAudit](ChassisVibrationAudit/) | Flags chassis-mounted sensors measuring vibration beyond the level considered safe for onboard electronics | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
