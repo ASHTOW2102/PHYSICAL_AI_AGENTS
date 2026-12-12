@@ -35,6 +35,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [HydraulicPressureOverloadAudit](HydraulicPressureOverloadAudit/) | Flags hydraulic actuator circuits running above their rated pressure limit | Yes |
 
+| [ServoDutyCycleOverrunAudit](ServoDutyCycleOverrunAudit/) | Flags servo motors sustaining a duty cycle above the manufacturer's rated continuous limit | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
