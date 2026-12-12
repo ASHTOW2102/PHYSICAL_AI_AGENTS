@@ -51,6 +51,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [RegenBrakingCurrentAudit](RegenBrakingCurrentAudit/) | Flags regenerative braking circuits returning current above the battery's safe charge-acceptance limit | Yes |
 
+| [ConveyorBeltOverspeedAudit](ConveyorBeltOverspeedAudit/) | Flags conveyor systems running faster than the rated safe belt speed | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
