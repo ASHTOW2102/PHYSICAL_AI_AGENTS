@@ -125,6 +125,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [SafetyLightCurtainResponseAudit](SafetyLightCurtainResponseAudit/) | Flags safety light curtains whose measured response time exceeds the certified maximum | Yes |
 
+| [RobotJointLubricantDegradationAudit](RobotJointLubricantDegradationAudit/) | Flags joint lubricant whose viscosity has degraded enough to risk increased wear and friction | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
