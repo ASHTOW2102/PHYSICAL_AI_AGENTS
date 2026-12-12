@@ -79,6 +79,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [StepperMissedStepAudit](StepperMissedStepAudit/) | Flags stepper motor drives accumulating missed steps beyond the threshold that causes positional drift | Yes |
 
+| [PneumaticLeakRateAudit](PneumaticLeakRateAudit/) | Flags pneumatic actuator circuits leaking pressure faster than the safe operating rate | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
