@@ -77,6 +77,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [ProximitySensorBlindSpotAudit](ProximitySensorBlindSpotAudit/) | Flags proximity sensor arrays whose combined blind spot exceeds the safe coverage gap | Yes |
 
+| [StepperMissedStepAudit](StepperMissedStepAudit/) | Flags stepper motor drives accumulating missed steps beyond the threshold that causes positional drift | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
