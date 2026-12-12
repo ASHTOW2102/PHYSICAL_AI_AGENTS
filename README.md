@@ -99,6 +99,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [WirelessChargingMisalignmentAudit](WirelessChargingMisalignmentAudit/) | Flags wireless charging docking attempts misaligned enough to drop charging efficiency below safe limits | Yes |
 
+| [ActuatorBacklashAudit](ActuatorBacklashAudit/) | Flags geared actuators whose measured backlash exceeds the tolerance needed for precise positioning | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
