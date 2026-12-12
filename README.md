@@ -87,6 +87,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [GyroscopeBiasDriftAudit](GyroscopeBiasDriftAudit/) | Flags gyroscopes whose bias drift rate exceeds the level that orientation estimation can safely tolerate | Yes |
 
+| [MagnetometerInterferenceAudit](MagnetometerInterferenceAudit/) | Flags magnetometers reading magnetic interference above the level that corrupts heading estimates | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
