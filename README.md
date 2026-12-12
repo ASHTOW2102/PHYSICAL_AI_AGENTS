@@ -29,6 +29,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [WheelSlipRatioAudit](WheelSlipRatioAudit/) | Flags wheeled robots whose measured wheel slip ratio exceeds the safe traction threshold | Yes |
 
+| [LidarScanLatencyAudit](LidarScanLatencyAudit/) | Flags LIDAR scan pipelines whose end-to-end latency exceeds the real-time safety budget | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
