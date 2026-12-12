@@ -55,6 +55,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [ArmCollisionForceAudit](ArmCollisionForceAudit/) | Flags manipulator collisions where the measured contact force exceeds the human-safe interaction limit | Yes |
 
+| [SensorFusionLatencyAudit](SensorFusionLatencyAudit/) | Flags multi-sensor fusion pipelines whose output latency exceeds the control loop's real-time budget | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
