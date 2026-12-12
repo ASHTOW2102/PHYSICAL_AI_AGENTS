@@ -101,6 +101,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [ActuatorBacklashAudit](ActuatorBacklashAudit/) | Flags geared actuators whose measured backlash exceeds the tolerance needed for precise positioning | Yes |
 
+| [RobotFallDetectionLatencyAudit](RobotFallDetectionLatencyAudit/) | Flags fall-detection routines whose response latency exceeds the window needed to trigger protective action | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
