@@ -27,6 +27,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 | [MotorCurrentLimitAudit](MotorCurrentLimitAudit/) | Flags motor current sustained above the continuous rating | Yes |
 | [TeleoperationLatencyCompensationAudit](TeleoperationLatencyCompensationAudit/) | Flags teleoperation latency exceeding the safe reaction margin uncompensated | Yes |
 
+| [WheelSlipRatioAudit](WheelSlipRatioAudit/) | Flags wheeled robots whose measured wheel slip ratio exceeds the safe traction threshold | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
