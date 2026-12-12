@@ -45,6 +45,8 @@ A growing collection of practical, self-contained AI agents for humanoid robot m
 
 | [GripperCycleWearAudit](GripperCycleWearAudit/) | Flags grippers that have exceeded their rated actuation cycle count without inspection | Yes |
 
+| [ThermalCameraHotspotAudit](ThermalCameraHotspotAudit/) | Flags thermal imaging readings on the robot body exceeding the safe hotspot temperature | Yes |
+
 ## Getting started
 
 Each agent lives in its own folder with an `agent.py` exposing an `audit()` function, a `README.md`, and a `tests/` directory. Clone the repo, `cd` into any agent's folder, and run:
